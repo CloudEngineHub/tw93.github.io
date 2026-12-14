@@ -9,7 +9,7 @@ Tw93 is a product engineer based in Hangzhou, China. He designs, builds, and mai
 - **Values**: Believes in AI, invests in AI, believes in long-termism. Dislikes tech celebrity culture and hype.
 - **Philosophy**: Tools should be small, fast, and solve one problem well.
 - **How readers describe the work**: not chasing hype, restraint over feature count, light and genuinely usable, attention to aesthetic detail, long-termism, and something of the Hackers & Painters spirit. In the original Chinese: 不追热点、简洁克制、轻量好用、审美细节、长期主义、黑客与画家的气质.
-- **GitHub**: 180K+ stars, 18K+ forks, 14,153 followers
+- **GitHub**: 180K+ stars, 18K+ forks, 14,159 followers
 
 He prefers Rust for performance-critical systems, Swift for macOS-native experiences, and keeps dependencies minimal. He actively maintains his projects, responds to community issues, and publishes a weekly newsletter (潮流周刊) covering tech discoveries and lifestyle.
 
@@ -34,8 +34,8 @@ Pake wraps any web page into a native desktop application using Tauri v2. A typi
 
 - Website: https://pake.run
 - Source: https://github.com/tw93/Pake
-- Stars: 64,418
-- Forks: 13,141
+- Stars: 64,435
+- Forks: 13,148
 - Stack: Rust, Tauri v2, TypeScript
 - License: GPL-3.0
 - Latest Release: V3.22.0 "Anchor" (2026-12-07)
@@ -113,7 +113,7 @@ Kaku (書く) is a deeply customized WezTerm fork for macOS. It keeps full Lua a
 
 - Website: https://kaku.fun
 - Source: https://github.com/tw93/Kaku
-- Stars: 6,310
+- Stars: 6,309
 - Forks: 336
 - Stack: Rust, Lua, Metal/GPU
 - License: MIT
@@ -200,7 +200,7 @@ MiaoYan (妙言) is a native Markdown note app. The recommended App Store editio
 
 - Website: https://miaoyan.app
 - Source: https://github.com/tw93/MiaoYan
-- Stars: 8,886
+- Stars: 8,888
 - Forks: 533
 - Stack: Swift, AppKit
 - License: MIT
@@ -279,8 +279,8 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 78,028
-- Forks: 2,842
+- Stars: 78,108
+- Forks: 2,846
 - Stack: Shell, Go
 - License: GPL-3.0
 - Requirements: macOS (macOS 12 or later; macOS 14 or later for the Homebrew path). A separate Windows CLI lives on the windows branch and installs with `scoop install mole`.
@@ -499,7 +499,7 @@ A: No. Yado is a closed source commercial product. Guides, bug reports and featu
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,729
+- Stars: 7,733
 - Forks: 442
 - Stack: Markdown, Shell
 - License: MIT
@@ -527,6 +527,41 @@ A: The install command adds all eight at once. Each skill is independent and onl
 **Q: Does Waza work with AI coding tools besides Claude Code?**
 A: Yes. Waza installs into the shared ~/.agents/skills directory, so Codex, Cursor, Kimi Code CLI, Amp, Cline, and Antigravity CLI pick it up automatically. Claude Code and Codex also have native plugin marketplaces, Claude Desktop takes the released waza.zip, and Pi installs it with `pi install npm:@tw93/waza`.
 
+#### README Excerpt
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tw93/Waza/main/assets/logo.svg" width="120" />
+  <h1>Waza</h1>
+  <p><b>Tw93's engineering habits, turned into your skills.</b></p>
+  <p>English · <a href="README_CN.md">中文</a> · <a href="README_TW.md">繁體</a> · <a href="README_JA.md">日本語</a> · <a href="README_KR.md">한국어</a> · <a href="README_DE.md">Deutsch</a> · <a href="README_FR.md">Français</a></p>
+  <a href="https://github.com/tw93/Waza/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/tw93/Waza/test.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
+  <a href="https://github.com/tw93/Waza/stargazers"><img src="https://img.shields.io/github/stars/tw93/Waza?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/tw93/Waza/releases"><img src="https://img.shields.io/github/v/tag/tw93/Waza?label=version&style=flat-square" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License"></a>
+  <a href="https://x.com/HiTw93"><img src="https://img.shields.io/badge/follow-Tw93-red?style=flat-square&logo=x" alt="Twitter"></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/waza_skills.svg" width="1000" />
+</div>
+
+###### Skills
+
+Each engineering habit gets an installed skill, a folder with reference docs, helper scripts, and gotchas from real failures. In Claude Code, type the slash command. In Codex, invoke the installed skill by name and follow the same playbook.
+
+| Skill | When | What it does |
+| :--- | :--- | :--- |
+| [`/think`](skills/think/SKILL.md) | Before building anything new | Challenges the problem, pressure-tests the design, and produces a decision-complete plan another agent can implement. |
+| [`/ui`](skills/ui/SKILL.md) | Building frontend interfaces | Produces distinctive UI, including screenshot-driven aesthetic iteration, with a committed direction rather than generic defaults. |
+| [`/check`](skills/check/SKILL.md) | After a task, before merging or release | Reviews the diff against project constraints, verifies the result, and handles approved release and maintainer actions. |
+| [`/hunt`](skills/hunt/SKILL.md) | Any bug, regression, or unexpected behavior | Systematic debugging. Root cause confirmed before any fix is applied, especially when something used to work. |
+| [`/write`](skills/write/SKILL.md) | Writing or editing prose | Rewrites prose to sound natural in Chinese and English. Cuts stiff, formulaic phrasing. |
+| [`/learn`](skills/learn/SKILL.md) | Diving into an unfamiliar domain | Six-phase research workflow: collect, digest, outline, fill in, refine, then self-review and publish. |
+| [`/read`](skills/read/SKILL.md) | Any URL or PDF | Returns a concise summary, or clean Markdown for conversion, quotes, citations, saving, or further research. |
+
+[...truncated]
 
 ### Kami
 
@@ -534,7 +569,7 @@ Kami is a document design system that produces beautifully typeset PDFs. It uses
 
 - Website: https://kami.tw93.fun
 - Source: https://github.com/tw93/Kami
-- Stars: 12,823
+- Stars: 12,830
 - Forks: 599
 - Stack: HTML, CSS, Python
 - License: MIT
@@ -562,6 +597,65 @@ A: Yes. Kami ships 18 inline SVG diagram types, including architecture, flowchar
 **Q: What languages does Kami support for typesetting?**
 A: English, Chinese, Japanese, and Korean. English and Chinese are optimized paths; Japanese and Korean are best-effort CJK paths with language-specific fonts and visual QA before delivery.
 
+#### README Excerpt
+
+<div align="center">
+  <img src="skills/kami/assets/images/logo.svg" width="120" />
+  <h1>Kami</h1>
+  <p><b>Good content deserves good paper.</b></p>
+  <p>English · <a href="README_CN.md">中文</a> · <a href="README_TW.md">繁體</a> · <a href="README_JA.md">日本語</a> · <a href="README_KR.md">한국어</a> · <a href="README_DE.md">Deutsch</a> · <a href="README_FR.md">Français</a></p>
+  <a href="https://github.com/tw93/kami/stargazers"><img src="https://img.shields.io/github/stars/tw93/kami?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/tw93/kami/releases"><img src="https://img.shields.io/github/v/tag/tw93/kami?label=version&style=flat-square" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License"></a>
+  <a href="https://x.com/HiTw93"><img src="https://img.shields.io/badge/follow-Tw93-red?style=flat-square&logo=x" alt="Twitter"></a>
+</div>
+
+###### Why
+
+Kami (紙, かみ) means "paper" in Japanese. It gives AI agents layout rules and templates for PDF, PNG, and editable PowerPoint output, with nine built-in document templates and a product landing page.
+
+As the delivery piece of the trilogy, Kami works alongside [Kaku](https://github.com/tw93/Kaku) (書く), built for writing code, and [Waza](https://github.com/tw93/Waza) (技), built around engineering habits, so technical work is not only logically rigorous but also visually compelling.
+
+###### Showcase
+
+Sample PDFs in several formats and languages. Click any preview to open it.
+
+<table>
+<tr>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-musk-resume.pdf"><img src="site/assets/demos/demo-musk-resume.png" alt="Founder resume"></a>
+    <br><b>Resume</b> · English
+    <br><sub>Founder resume, 2 pages</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-kami-print.pdf"><img src="site/assets/demos/demo-kami-print.png" alt="Kami print one-pager"></a>
+    <br><b>One-Pager</b> · 中文
+    <br><sub>Kami 介绍 · 白底打印版</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-tesla.pdf"><img src="site/assets/demos/demo-tesla.png" alt="Tesla equity report"></a>
+    <br><b>Equity Report</b> · 中文
+    <br><sub>Tesla Q1 2026 财报点评</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-agent-slides.pdf"><img src="site/assets/demos/demo-agent-slides.png" alt="Agent keynote slides" /></a>
+    <br><b>Slides</b> · English
+    <br><sub>Agent keynote, 8 slides</sub>
+  </td>
+</tr>
+<tr>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-mole.pdf"><img src="site/assets/demos/demo-mole.png" alt="Mole product brief"></a>
+    <br><b>One-Pager</b> · English
+    <br><sub>Mole product brief, 1 page</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-letter.pdf"><img src="site/assets/demos/demo-letter.png" alt="Recommendation letter"></a>
+    <br><b>Letter</b> · 中文
+    <br><sub>推荐信, 1 页</sub>
+  </td>
+
+[...truncated]
 
 ## Secondary Projects
 
@@ -832,7 +926,7 @@ A: Both. His blog (tw93.fun) has posts in both languages. Project documentation 
 A: Pake uses Tauri (Rust + system WebView) instead of bundling Chromium. Apps are ~20x smaller and more resource-efficient.
 
 **Q: What is 潮流周刊 (Trendy Weekly)?**
-A: A Chinese-language weekly newsletter curating tech discoveries, interesting tools, and lifestyle content. Published at weekly.tw93.fun with 293 issues since 2021.
+A: A Chinese-language weekly newsletter curating tech discoveries, interesting tools, and lifestyle content. Published at weekly.tw93.fun with 294 issues since 2021.
 
 **Q: How do I install Pake?**
 A: Run `npm install -g pake-cli`, then `pake <url>` to turn any webpage into a desktop app. Pre-built popular apps are also available on the GitHub releases page.
@@ -892,6 +986,7 @@ A: Kami (https://kami.tw93.fun). Warm parchment typesetting system for resumes, 
 
 From [tw93.fun](https://tw93.fun) (10 most recent):
 
+- [我在杭州吃过的 32 家最好吃的店](https://tw93.fun/2026-12-14/hangzhou-food.html) (2026-12-14)
 - [2026 年我买到的 36 件好东西](https://tw93.fun/2026-12-04/goods.html) (2026-12-04)
 - [2026 年我的常用 Mac 软件](https://tw93.fun/2026-11-23/mac-apps.html) (2026-11-23)
 - [我的 10 条人生最佳实践](https://tw93.fun/2026-11-03/senior.html) (2026-11-03)
@@ -901,12 +996,12 @@ From [tw93.fun](https://tw93.fun) (10 most recent):
 - [Mole 出 Mac 版后，用户教会了我做产品](https://tw93.fun/2026-08-16/mole-mac.html) (2026-08-16)
 - [你不知道的具身智能：从小机器狗到 Optimus](https://tw93.fun/2026-06-07/robot.html) (2026-06-07)
 - [你不知道的 GEO：AI 可见性的原理、实践与取舍](https://tw93.fun/2026-05-01/ai-visibility.html) (2026-05-01)
-- [你不知道的 AI Coding：非技术人的上手、场景与实战](https://tw93.fun/2026-04-26/ai-coding.html) (2026-04-26)
 
 ## Weekly Issues (Chinese)
 
 From [weekly.tw93.fun](https://weekly.tw93.fun) (潮流周刊, 12 most recent):
 
+- [第294期 - 小自行车](https://weekly.tw93.fun/posts/294/) (2026-12-14)
 - [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) (2026-12-07)
 - [第292期 - 亚运公园](https://weekly.tw93.fun/posts/292/) (2026-11-30)
 - [第291期 - 晚秋良渚](https://weekly.tw93.fun/posts/291/) (2026-11-23)
@@ -918,12 +1013,12 @@ From [weekly.tw93.fun](https://weekly.tw93.fun) (潮流周刊, 12 most recent):
 - [第285期 - 陵水的云](https://weekly.tw93.fun/posts/285/) (2026-10-12)
 - [第284期 - 小资餐厅](https://weekly.tw93.fun/posts/284/) (2026-09-28)
 - [第283期 - 经典电影](https://weekly.tw93.fun/posts/283/) (2026-09-21)
-- [第282期 - 夜雾上海](https://weekly.tw93.fun/posts/282/) (2026-09-14)
 
 ## Weekly Issues (English)
 
 From [weekly.tw93.fun/en](https://weekly.tw93.fun/en/) (Tw93 Weekly, 12 most recent):
 
+- [294. Little Bicycle](https://weekly.tw93.fun/en/posts/294/) (2026-12-14)
 - [293. Xixi Dawn Redwoods](https://weekly.tw93.fun/en/posts/293/) (2026-12-07)
 - [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) (2026-11-30)
 - [291. Late Autumn in Liangzhu](https://weekly.tw93.fun/en/posts/291/) (2026-11-23)
@@ -935,7 +1030,6 @@ From [weekly.tw93.fun/en](https://weekly.tw93.fun/en/) (Tw93 Weekly, 12 most rec
 - [285. Clouds of Lingshui](https://weekly.tw93.fun/en/posts/285/) (2026-10-12)
 - [284. A Stylish Restaurant](https://weekly.tw93.fun/en/posts/284/) (2026-09-28)
 - [283. Classic Films](https://weekly.tw93.fun/en/posts/283/) (2026-09-21)
-- [282. Night Fog Shanghai](https://weekly.tw93.fun/en/posts/282/) (2026-09-14)
 
 ## Links
 
